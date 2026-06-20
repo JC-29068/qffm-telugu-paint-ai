@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Painting basics",
+    "keywords": ["painting", "paint", "canvas", "art", "drawing", "color", "beginner"],
+    "summary": "Good painting starts with a clear subject, simple shapes, and controlled values. Beginners should block in large light and dark areas first, then add color and small details near the end."
+  },
+  {
+    "title": "Color mixing",
+    "keywords": ["color", "mixing", "palette", "warm", "cool", "contrast", "shade"],
+    "summary": "Use warm and cool versions of primary colors to make cleaner mixes. Add small amounts gradually, and use complementary colors to mute a color instead of adding only black."
+  },
+  {
+    "title": "Acrylic painting",
+    "keywords": ["acrylic", "fast drying", "layers", "medium", "brush"],
+    "summary": "Acrylic paint dries quickly, so work in thin layers and keep a spray bottle nearby. Use water for light thinning and acrylic medium when you want smoother flow without weakening the paint."
+  },
+  {
+    "title": "Oil painting",
+    "keywords": ["oil", "linseed", "turpentine", "fat over lean", "glazing"],
+    "summary": "Oil painting supports slow blending and rich layers. Follow fat over lean: early layers should be thinner, later layers can contain more oil to reduce cracking."
+  },
+  {
+    "title": "Watercolor painting",
+    "keywords": ["watercolor", "wash", "paper", "wet on wet", "transparent"],
+    "summary": "Watercolor relies on transparent layers and the white of the paper. Start with light washes, preserve highlights, and let wet areas dry before adding sharp details."
+  },
+  {
+    "title": "Brush control",
+    "keywords": ["brush", "stroke", "edge", "texture", "detail"],
+    "summary": "Hold the brush farther back for loose strokes and closer to the ferrule for detail. Vary pressure, angle, and paint load to create texture and confident edges."
+  },
+  {
+    "title": "Composition",
+    "keywords": ["composition", "focal point", "balance", "rule of thirds", "layout"],
+    "summary": "A strong composition guides the viewer toward one main focal point. Use value contrast, placement, and simpler surrounding areas to keep the painting readable."
+  },
+  {
+    "title": "Portrait painting",
+    "keywords": ["portrait", "face", "skin", "eyes", "nose", "mouth"],
+    "summary": "Portraits work best when the big head shape, proportions, and light direction are correct before details. Skin colors are usually mixtures of warm and cool reds, yellows, browns, and muted blues."
+  },
+  {
+    "title": "Landscape painting",
+    "keywords": ["landscape", "sky", "tree", "mountain", "distance", "perspective"],
+    "summary": "Landscapes need clear foreground, middle ground, and background. Distant objects are usually lighter, cooler, and less detailed because of atmospheric perspective."
+  },
+  {
+    "title": "Fixing muddy colors",
+    "keywords": ["muddy", "muddy color", "color", "dirty color", "dull", "overmix", "fix"],
+    "summary": "Muddy color often comes from mixing too many pigments or repeatedly brushing wet layers. Clean the brush, remix fewer colors, and let layers dry before correcting."
+  }
+]

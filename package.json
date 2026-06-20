@@ -1,0 +1,14 @@
+{
+  "name": "telugu-voice-agent",
+  "version": "1.0.0",
+  "description": "Simple local Telugu voice assistant agent simulator",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "GitHub Copilot",
+  "license": "MIT",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}

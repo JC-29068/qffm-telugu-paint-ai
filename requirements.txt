@@ -1,0 +1,7 @@
+edge-tts>=6.1.0
+SpeechRecognition>=3.10.0
+sounddevice>=0.5.0
+numpy>=1.26.0
+playsound3>=3.0.0
+openai>=1.0.0
+flask>=3.0.0

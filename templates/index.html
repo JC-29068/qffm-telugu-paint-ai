@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telugu Voice Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">🎙️</div>
+      <div>
+        <h1>Telugu Voice Assistant</h1>
+        <p class="subtitle">మాట్లాడండి — నేను వింటాను</p>
+      </div>
+    </header>
+
+    <main class="chat-area" id="chatArea">
+      <div class="welcome-card">
+        <p>మైక్ బటన్ నొక్కి మాట్లాడండి</p>
+        <p class="hint">Press the mic button and speak</p>
+      </div>
+    </main>
+
+    <div class="live-transcript" id="liveTranscript"></div>
+
+    <div class="status-bar">
+      <span class="status-dot" id="statusDot"></span>
+      <span id="statusText">సిద్ధంగా ఉన్నాను</span>
+    </div>
+
+    <div class="text-input-row">
+      <input type="text" id="textInput" placeholder="టైప్ చేయండి / Type here..." autocomplete="off">
+      <button class="send-btn" id="sendBtn" title="Send">➤</button>
+    </div>
+
+    <footer class="controls">
+      <button class="btn-secondary" id="resetBtn" title="Restart">↺</button>
+
+      <button class="mic-btn" id="micBtn" aria-label="Speak">
+        <svg class="mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+          <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+          <line x1="12" y1="19" x2="12" y2="23"/>
+          <line x1="8" y1="23" x2="16" y2="23"/>
+        </svg>
+        <span class="mic-label" id="micLabel">నొక్కి మాట్లాడండి</span>
+      </button>
+
+      <button class="btn-secondary" id="stopBtn" title="Stop speaking">⏹</button>
+    </footer>
+  </div>
+
+  <script src="/static/app.js?v=voice-fix-1"></script>
+</body>
+</html>
